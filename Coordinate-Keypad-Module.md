@@ -1,0 +1,1 @@
+This block unlocks dimensional travel, it also allows you to set the coordinates and dimension using the "/tardis set" command.
