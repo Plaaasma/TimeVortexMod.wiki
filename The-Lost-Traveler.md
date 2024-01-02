@@ -1,0 +1,1 @@
+This an NPC modeled after Captain Jack Harkness. He will spawn randomly in little generate structures in the time vortex dimension. He has trades in order to help you get out of the time vortex should you get stuck there like the interface, throttle, keypad, and coordinate designator for the blocks you'll find around the time vortex.
