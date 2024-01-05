@@ -2,4 +2,5 @@ Once you have a euclidean TARDIS, you can place as many of these as you want ins
 
 
 
-![image](https://github.com/Plaaasma/TimeVortexMod/assets/47513553/4335414e-182b-4bd7-a40e-8b0f1a2c1dde)
+![image](https://github.com/Plaaasma/TimeVortexMod/assets/47513553/f5465c95-8c75-48ac-ba1f-7019d9fe55bd)
+
