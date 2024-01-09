@@ -4,6 +4,8 @@ enableThrottle() returns -> Boolean     This method doesn't take any arguments, 
 
 isFlying() returns -> Boolean     This method doesn't take any arguments, it will return true if the throttle is enabled and false otherwise.
 
+getFlightTime() returns -> Integer     This method doesn't take any arguments, it will return the amount of time left in flight as an integer.
+
 setCoords(String coords) returns -> Boolean     This function takes a string in the format of "123 69 -420" and sets the coordinates accordingly, it will return false if you didn't format it correctly and true if it set the coords properly.
 
 setDimension(String dimension_name) returns -> Boolean     This function takes the lowercase id of a dimension and sets it accordingly for example the overworld is "overworld" and the end is "the_end" you can find a list of the dimension names by typing "/execute in " and looking at the recommended options. Simply use everything after the colon. The returned boolean will always be true.
