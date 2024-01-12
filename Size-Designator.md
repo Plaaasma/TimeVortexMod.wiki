@@ -1,0 +1,3 @@
+This item allows you to set your size using a system like the worldedit wand. You right click on your first position, then on your second position, and then right click on the size manipulator. This will tell the manipulator what blocks you want to take with you. You can sneak and hold right click to see the area that you've selected. Keep in mind you still need size upgrades, each size upgrade is equal to 256 blocks so with max size upgrades you can take a 16x16x16 area aka 4096 blocks. I am working on a new method of teleportation that will be much faster so I can do larger amounts of blocks at once.
+
+![0d2089f4ecdb42c0bd7ab5005cac83b2](https://github.com/Plaaasma/TimeVortexMod/assets/47513553/1af6d6c7-bcd9-4f3d-b0df-385f412ccb40)
