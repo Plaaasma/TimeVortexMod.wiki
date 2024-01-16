@@ -21,3 +21,5 @@ getExtDimension() returns -> String     This function takes no arguments, it ret
 getTargetRotation() returns -> String     This functions takes no arguments, it returns the name of the target orientation for the TARDIS.
 
 getTargetBlock() returns -> String     This function takes no arguments, it returns the name of the block you would replace if you landed there
+
+setSign(String sign_text) returns -> Boolean     This function takes a single string as an argument and will set the exterior sign to this text. The text must be 16 characters or less. The returned boolean will be true if it set and false otherwise.
