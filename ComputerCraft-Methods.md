@@ -2,6 +2,10 @@ These are functions you can call using the computercraft peripherals api.
 
 enableThrottle() returns -> Boolean     This method doesn't take any arguments, just call it and the throttle will be enabled.
 
+disableThrottle() returns -> Boolean     This method doesn't take any arguments, just call it and the throttle will be disabled.
+
+readyToLand() returns -> Boolean     This method doesn't take any arguments, it will return true if the TARDIS is ready to land (only necessary in BOTI).
+
 isFlying() returns -> Boolean     This method doesn't take any arguments, it will return true if the throttle is enabled and false otherwise.
 
 getFlightTime() returns -> Integer     This method doesn't take any arguments, it will return the amount of time left in flight as an integer.
